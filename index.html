@@ -1,0 +1,1037 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>イノベ フィールド キャンプ｜学校の外で、未来を見つける。</title>
+<meta name="description" content="イノベ地域の企業・人・地域を取材し、高校生の視点で、動画・SNS・デザイン・提案にまとめるフィールド型クリエイティブプログラム。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@500;700;900&family=Space+Grotesk:wght@500;600;700&family=Yomogi&display=swap" rel="stylesheet">
+<style>
+/* ================================================================
+   INNOVE FIELD CAMP — POP EDITION
+   neo-pop / sticker culture / bento layout
+   ================================================================ */
+:root{
+  --cream:#FBF8EF;
+  --ink:#15262B;
+  --teal:#19B5C2;
+  --teal-dark:#0E8C9C;
+  --mint:#9BE8DF;
+  --lime:#C7F25F;
+  --lime-dark:#86B82E;
+  --yellow:#FFD43A;
+  --coral:#FF6B57;
+  --lav:#C9B8FF;
+  --fipo-blue:#4793C9;
+  --fipo-navy:#566BAB;
+  --bd:2px solid var(--ink);
+  --sh:6px 6px 0 var(--ink);
+  --sh-s:4px 4px 0 var(--ink);
+  --r:22px;
+  --ease:cubic-bezier(.22,1,.36,1);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+::selection{background:var(--lime);color:var(--ink)}
+html{scroll-behavior:smooth}
+body{
+  font-family:'Zen Kaku Gothic New',sans-serif;
+  background:var(--cream);color:var(--ink);
+  line-height:1.95;font-size:15px;font-weight:500;
+  overflow-x:hidden;-webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;display:block}
+.en{font-family:'Space Grotesk',sans-serif;letter-spacing:.02em}
+.hand{font-family:'Yomogi',cursive}
+
+.container{max-width:1140px;margin:0 auto;padding:0 clamp(18px,4vw,40px)}
+section{padding:clamp(70px,10vh,120px) 0}
+
+/* — dotted paper bg — */
+.dotted{
+  background-image:radial-gradient(rgba(21,38,43,.13) 1.3px,transparent 1.3px);
+  background-size:26px 26px;
+}
+
+/* — section title system — */
+.tt{display:flex;flex-direction:column;gap:6px;margin-bottom:40px}
+.tt-badge{
+  align-self:flex-start;display:inline-flex;align-items:center;gap:8px;
+  background:var(--ink);color:var(--cream);border-radius:999px;
+  font-family:'Space Grotesk',sans-serif;font-size:11px;font-weight:700;letter-spacing:.22em;
+  padding:7px 18px;transform:rotate(-2deg);
+}
+.tt-badge i{font-style:normal;color:var(--lime)}
+.tt h2{font-size:clamp(28px,5vw,46px);font-weight:900;line-height:1.4;letter-spacing:.02em}
+.tt h2 .mk{
+  background:linear-gradient(transparent 58%,var(--yellow) 58%);
+  padding:0 2px;
+}
+.tt .sub{font-size:13.5px;color:rgba(21,38,43,.62);max-width:560px;line-height:2.1}
+
+/* — sticker chip — */
+.stk{
+  display:inline-flex;align-items:center;gap:6px;
+  border:var(--bd);border-radius:999px;background:#fff;
+  font-size:12px;font-weight:800;letter-spacing:.04em;
+  padding:7px 15px;box-shadow:var(--sh-s);
+  transition:transform .25s var(--ease),box-shadow .25s;
+}
+.stk:hover{transform:translate(2px,2px);box-shadow:2px 2px 0 var(--ink)}
+
+/* — buttons — */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:10px;
+  border:var(--bd);border-radius:999px;text-decoration:none;
+  font-weight:900;font-size:14.5px;letter-spacing:.04em;
+  padding:16px 34px;box-shadow:var(--sh);color:var(--ink);
+  transition:transform .25s var(--ease),box-shadow .25s;position:relative;
+}
+.btn:hover{transform:translate(3px,3px);box-shadow:3px 3px 0 var(--ink)}
+.btn:active{transform:translate(6px,6px);box-shadow:0 0 0 var(--ink)}
+.btn-lime{background:var(--lime)}
+.btn-yellow{background:var(--yellow)}
+.btn-white{background:#fff}
+.btn-teal{background:var(--teal);color:#fff}
+.btn .en-s{font-family:'Space Grotesk',sans-serif;font-size:10px;font-weight:700;letter-spacing:.26em;opacity:.6}
+
+/* — reveal — */
+.rv{opacity:0;transform:translateY(28px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
+.rv.on{opacity:1;transform:none}
+.rv-d1{transition-delay:.07s}.rv-d2{transition-delay:.14s}.rv-d3{transition-delay:.21s}
+.rv-d4{transition-delay:.28s}.rv-d5{transition-delay:.35s}.rv-d6{transition-delay:.42s}
+
+/* ============ HEADER ============ */
+header{
+  position:fixed;top:0;left:0;right:0;z-index:100;
+  transition:background .3s,box-shadow .3s;
+}
+header.scrolled{background:rgba(251,248,239,.94);backdrop-filter:blur(10px);box-shadow:0 2px 0 var(--ink)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:68px;max-width:1280px;margin:0 auto;padding:0 clamp(16px,3vw,32px)}
+.nav-fipo img{height:15px;width:auto;max-width:min(58vw,250px)}
+.nav-right{display:flex;align-items:center;gap:12px}
+.nav-link{
+  font-family:'Space Grotesk',sans-serif;font-size:12px;font-weight:700;letter-spacing:.14em;
+  text-decoration:none;color:var(--ink);padding:6px 4px;position:relative;
+}
+.nav-link::after{content:"";position:absolute;left:0;bottom:0;width:100%;height:2px;background:var(--teal);transform:scaleX(0);transition:transform .3s var(--ease)}
+.nav-link:hover::after{transform:scaleX(1)}
+.nav-member{
+  display:inline-flex;align-items:center;gap:8px;text-decoration:none;
+  background:var(--ink);color:var(--cream);border-radius:999px;
+  font-size:12.5px;font-weight:800;padding:10px 22px;
+  border:var(--bd);box-shadow:3px 3px 0 rgba(21,38,43,.25);
+  transition:transform .25s var(--ease),box-shadow .25s,background .25s;
+}
+.nav-member:hover{transform:translate(2px,2px);box-shadow:1px 1px 0 rgba(21,38,43,.25);background:var(--teal-dark)}
+@media(max-width:760px){.nav-link{display:none}}
+
+/* ============ HERO (bento) ============ */
+.hero{padding:108px 0 30px;position:relative;overflow:hidden}
+.hero-blob{position:absolute;border-radius:50%;filter:blur(60px);opacity:.5;pointer-events:none}
+.hb1{width:46vw;height:46vw;right:-12vw;top:-10vw;background:var(--mint)}
+.hb2{width:34vw;height:34vw;left:-10vw;bottom:-10vw;background:#E5F7B8}
+.bento{
+  position:relative;z-index:2;
+  display:grid;gap:16px;
+  grid-template-columns:repeat(12,1fr);
+  grid-auto-rows:minmax(86px,auto);
+}
+.cell{
+  border:var(--bd);border-radius:var(--r);background:#fff;
+  box-shadow:var(--sh);overflow:hidden;position:relative;
+}
+/* main copy cell */
+.c-copy{grid-column:1/8;grid-row:span 4;padding:clamp(26px,4vw,48px);display:flex;flex-direction:column;justify-content:center;background:#fff}
+.c-copy .eyebrow{
+  display:inline-flex;align-self:flex-start;align-items:center;gap:8px;
+  font-family:'Space Grotesk',sans-serif;font-size:10.5px;font-weight:700;letter-spacing:.26em;
+  border:var(--bd);border-radius:999px;padding:6px 14px;background:var(--mint);
+  margin-bottom:22px;box-shadow:var(--sh-s);
+}
+.c-copy h1{
+  font-size:clamp(34px,5.4vw,62px);font-weight:900;line-height:1.34;letter-spacing:.02em;
+  margin-bottom:18px;white-space:nowrap;
+}
+.c-copy h1 .w1,.c-copy h1 .w2{display:block;overflow:hidden}
+.c-copy h1 .w1 span,.c-copy h1 .w2 span{display:inline-block;transform:translateY(110%);animation:rise .9s var(--ease) forwards}
+.c-copy h1 .w2 span{animation-delay:.12s}
+@keyframes rise{to{transform:none}}
+.c-copy h1 .grad{
+  background:linear-gradient(110deg,var(--teal-dark),var(--teal) 55%,var(--lime-dark));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.c-copy .lead{font-size:14px;color:rgba(21,38,43,.66);max-width:430px;line-height:2.15;margin-bottom:26px}
+.c-copy .actions{display:flex;gap:14px;flex-wrap:wrap}
+/* logo cell */
+.c-logo{
+  grid-column:8/13;grid-row:span 3;
+  background:linear-gradient(140deg,var(--mint),#D7F6EF 55%,#EAF9D9);
+  display:flex;align-items:center;justify-content:center;padding:26px;
+}
+.c-logo img{width:74%;max-width:300px;animation:bob 6s ease-in-out infinite}
+@keyframes bob{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-10px) rotate(2deg)}}
+.c-logo .spark{position:absolute;font-size:26px;animation:spin 9s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+/* news cell */
+.c-news{
+  grid-column:8/13;grid-row:span 1;background:var(--yellow);
+  display:flex;align-items:center;gap:14px;padding:0 22px;text-decoration:none;color:var(--ink);
+  transition:background .3s;
+}
+.c-news:hover{background:#FFE26E}
+.c-news .tag{
+  font-family:'Space Grotesk',sans-serif;font-size:10px;font-weight:700;letter-spacing:.2em;
+  background:var(--ink);color:var(--yellow);border-radius:999px;padding:5px 13px;flex-shrink:0;
+}
+.c-news .txt{font-size:12.5px;font-weight:800;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;flex:1}
+.c-news .ar{font-weight:900;flex-shrink:0}
+/* data cells */
+.c-d1,.c-d2,.c-d3{grid-column:span 4;padding:18px 22px;display:flex;flex-direction:column;justify-content:center}
+.c-d1{background:#fff}.c-d2{background:var(--lav)}.c-d3{background:var(--lime)}
+.c-dk{font-family:'Space Grotesk',sans-serif;font-size:9.5px;font-weight:700;letter-spacing:.26em;opacity:.55;text-transform:uppercase}
+.c-dv{font-size:14.5px;font-weight:900;margin-top:2px;line-height:1.5}
+@media(max-width:880px){
+  .c-copy{grid-column:1/13;grid-row:auto}
+  .c-copy h1{white-space:normal}
+  .c-logo{grid-column:1/13;grid-row:auto;min-height:200px}
+  .c-news{grid-column:1/13}
+  .c-d1,.c-d2,.c-d3{grid-column:span 12}
+}
+
+/* — marquee — */
+.marquee{
+  margin-top:54px;border-top:var(--bd);border-bottom:var(--bd);
+  background:var(--ink);color:var(--cream);
+  padding:13px 0;overflow:hidden;transform:rotate(-1.2deg) scale(1.02);
+}
+.mq-track{display:flex;width:max-content;animation:mq 22s linear infinite}
+.mq-track span{
+  font-family:'Space Grotesk','Zen Kaku Gothic New',sans-serif;
+  font-weight:700;font-size:15px;letter-spacing:.14em;white-space:nowrap;padding-right:46px;
+}
+.mq-track span i{font-style:normal;color:var(--lime)}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+/* ============ ABOUT INNOVE ============ */
+.innove .card-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(20px,3.5vw,40px);align-items:stretch}
+.innove-main{
+  border:var(--bd);border-radius:var(--r);background:#fff;box-shadow:var(--sh);
+  padding:clamp(26px,4vw,44px);position:relative;overflow:hidden;
+}
+.innove-main::before{
+  content:"";position:absolute;top:0;left:0;right:0;height:10px;
+  background:repeating-linear-gradient(90deg,var(--fipo-blue) 0 26px,var(--coral) 26px 52px,var(--lime) 52px 78px,var(--yellow) 78px 104px,var(--lav) 104px 130px,var(--mint) 130px 156px);
+  border-bottom:var(--bd);
+}
+.innove-main p{font-size:13.5px;color:rgba(21,38,43,.7);line-height:2.2;margin-bottom:16px}
+.innove-host{
+  display:inline-flex;align-items:center;gap:16px;flex-wrap:wrap;
+  border:var(--bd);border-radius:14px;background:#F4F8FC;
+  padding:16px 20px;margin:8px 0 20px;
+}
+.innove-host .hl{font-family:'Space Grotesk',sans-serif;font-size:9.5px;font-weight:700;letter-spacing:.24em;opacity:.5}
+.innove-host img{height:15px;width:auto}
+.innove-facts{display:flex;flex-direction:column;gap:16px}
+.fact{
+  border:var(--bd);border-radius:var(--r);box-shadow:var(--sh);
+  padding:22px 26px;display:flex;align-items:center;gap:20px;
+  transition:transform .25s var(--ease),box-shadow .25s;
+}
+.fact:hover{transform:translate(3px,3px);box-shadow:3px 3px 0 var(--ink)}
+.fact:nth-child(1){background:#EBF3FB}
+.fact:nth-child(2){background:#fff}
+.fact:nth-child(3){background:#F3F0FF}
+.fact-v{
+  font-family:'Space Grotesk','Zen Kaku Gothic New',sans-serif;font-weight:700;
+  font-size:clamp(30px,3.6vw,42px);line-height:1;color:var(--fipo-navy);flex-shrink:0;min-width:96px;
+}
+.fact-v small{font-size:13px;font-weight:900}
+.fact-d{font-size:12px;color:rgba(21,38,43,.66);line-height:1.9}
+.fact-dots{display:flex;gap:5px;margin-top:8px}
+.fact-dots i{width:10px;height:10px;border-radius:50%;border:1.5px solid var(--ink)}
+@media(max-width:840px){.innove .card-grid{grid-template-columns:1fr}}
+
+/* ============ PROGRAMS ============ */
+.programs{background:var(--ink);color:var(--cream);position:relative;overflow:hidden}
+.programs .tt-badge{background:var(--lime);color:var(--ink)}
+.programs .tt-badge i{color:var(--ink)}
+.programs .tt h2{color:var(--cream)}
+.programs .tt h2 .mk{background:linear-gradient(transparent 58%,rgba(199,242,95,.35) 58%)}
+.programs .tt .sub{color:rgba(251,248,239,.55)}
+.prog-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(18px,3vw,32px)}
+.prog{
+  border:2px solid var(--cream);border-radius:var(--r);
+  padding:clamp(26px,3.6vw,42px);position:relative;overflow:hidden;
+  background:rgba(251,248,239,.04);
+  transition:transform .35s var(--ease),background .35s;
+}
+.prog:hover{transform:translateY(-6px);background:rgba(251,248,239,.08)}
+.prog-no{
+  position:absolute;top:-14px;right:6px;
+  font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:110px;line-height:1;
+  color:transparent;-webkit-text-stroke:1.5px rgba(251,248,239,.22);
+}
+.prog-tag{
+  display:inline-block;border-radius:999px;padding:6px 16px;margin-bottom:18px;
+  font-family:'Space Grotesk',sans-serif;font-size:10.5px;font-weight:700;letter-spacing:.24em;
+  border:2px solid;transform:rotate(-2deg);
+}
+.p1 .prog-tag{background:var(--mint);color:var(--ink);border-color:var(--mint)}
+.p2 .prog-tag{background:var(--lime);color:var(--ink);border-color:var(--lime)}
+.prog h3{font-size:clamp(19px,2.3vw,24px);font-weight:900;letter-spacing:.03em;margin-bottom:6px}
+.prog .copy{font-size:14px;font-weight:800;margin-bottom:16px}
+.p1 .copy{color:var(--mint)}.p2 .copy{color:var(--lime)}
+.prog p.d{font-size:13px;color:rgba(251,248,239,.6);line-height:2.1;margin-bottom:22px}
+.prog-chips{display:flex;flex-wrap:wrap;gap:8px}
+.prog-chips span{
+  font-size:11.5px;font-weight:700;border:1.5px solid rgba(251,248,239,.35);
+  border-radius:999px;padding:6px 14px;color:rgba(251,248,239,.85);
+  transition:all .25s;
+}
+.p1 .prog-chips span:hover{background:var(--mint);color:var(--ink);border-color:var(--mint)}
+.p2 .prog-chips span:hover{background:var(--lime);color:var(--ink);border-color:var(--lime)}
+@media(max-width:800px){.prog-grid{grid-template-columns:1fr}}
+
+/* ============ FLOW (horizontal snap) ============ */
+.flow{overflow:hidden}
+.flow-scroller{
+  display:flex;gap:18px;overflow-x:auto;padding:10px 4px 26px;
+  scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;
+  scrollbar-width:thin;scrollbar-color:var(--ink) transparent;
+}
+.flow-scroller::-webkit-scrollbar{height:8px}
+.flow-scroller::-webkit-scrollbar-thumb{background:var(--ink);border-radius:8px}
+.flow-card{
+  scroll-snap-align:start;flex:0 0 min(300px,82vw);
+  border:var(--bd);border-radius:var(--r);background:#fff;box-shadow:var(--sh);
+  padding:28px 26px 30px;position:relative;
+  transition:transform .3s var(--ease);
+}
+.flow-card:hover{transform:translateY(-6px) rotate(-.6deg)}
+.flow-card .no{
+  position:absolute;top:-16px;left:20px;
+  background:var(--teal);color:#fff;border:var(--bd);border-radius:999px;
+  font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:13px;
+  padding:5px 16px;box-shadow:var(--sh-s);transform:rotate(-3deg);
+}
+.flow-card:nth-child(2) .no{background:var(--coral)}
+.flow-card:nth-child(3) .no{background:var(--lime);color:var(--ink)}
+.flow-card:nth-child(4) .no{background:var(--lav);color:var(--ink)}
+.flow-card:nth-child(5) .no{background:var(--yellow);color:var(--ink)}
+.flow-card:nth-child(6) .no{background:var(--ink);color:var(--cream)}
+.flow-card .fc-en{font-family:'Space Grotesk',sans-serif;font-size:10px;font-weight:700;letter-spacing:.26em;color:var(--teal-dark);margin:14px 0 4px}
+.flow-card h3{font-size:19px;font-weight:900;margin-bottom:10px;letter-spacing:.03em}
+.flow-card p{font-size:12.5px;color:rgba(21,38,43,.66);line-height:2}
+.flow-card .doodle{margin-top:18px;height:54px;display:flex;align-items:flex-end}
+.flow-card .doodle svg{height:46px;width:auto;overflow:visible}
+.flow-hint{
+  display:flex;align-items:center;gap:10px;margin-top:6px;
+  font-size:11.5px;font-weight:700;color:rgba(21,38,43,.45);letter-spacing:.08em;
+}
+
+/* ============ ARCHIVE (polaroid) ============ */
+.archive{background:linear-gradient(150deg,#DFF6F1,#EFF9DC);border-top:var(--bd);border-bottom:var(--bd)}
+.arch-head{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;flex-wrap:wrap;margin-bottom:44px}
+.arch-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.pola{
+  background:#fff;border:var(--bd);border-radius:14px;box-shadow:var(--sh);
+  padding:12px 12px 18px;text-decoration:none;color:var(--ink);
+  transition:transform .35s var(--ease),box-shadow .35s;
+}
+.pola:nth-child(odd){transform:rotate(-1.6deg)}
+.pola:nth-child(even){transform:rotate(1.4deg)}
+.pola:hover{transform:rotate(0) translateY(-8px);box-shadow:8px 10px 0 var(--ink);z-index:2}
+.pola-ph{
+  aspect-ratio:4/3.1;border:var(--bd);border-radius:9px;margin-bottom:14px;
+  display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden;
+}
+.pp1{background:repeating-linear-gradient(45deg,#C9F0EB 0 14px,#DFF6F2 14px 28px)}
+.pp2{background:repeating-linear-gradient(-45deg,#EAF7CF 0 14px,#F2FADF 14px 28px)}
+.pp3{background:repeating-linear-gradient(45deg,#FFF0BE 0 14px,#FFF6D7 14px 28px)}
+.pp4{background:repeating-linear-gradient(-45deg,#FFE0D6 0 14px,#FFEDE7 14px 28px)}
+.pola-ph .cs{
+  font-family:'Space Grotesk',sans-serif;font-size:11px;font-weight:700;letter-spacing:.26em;
+  background:#fff;border:var(--bd);border-radius:999px;padding:6px 16px;transform:rotate(-4deg);
+}
+.pola h3{font-size:14px;font-weight:900;line-height:1.6;padding:0 6px}
+.pola .tags{font-size:10.5px;font-weight:700;color:rgba(21,38,43,.45);padding:0 6px;margin-top:2px}
+.pola .hand-date{font-family:'Yomogi',cursive;font-size:12px;color:rgba(21,38,43,.55);padding:0 6px;margin-top:6px}
+@media(max-width:900px){.arch-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:520px){.arch-grid{grid-template-columns:1fr}}
+
+/* ============ FIELD ============ */
+.field .fg{display:grid;grid-template-columns:.95fr 1.05fr;gap:clamp(24px,5vw,64px);align-items:center}
+.field-kw{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.map-card{
+  border:var(--bd);border-radius:var(--r);box-shadow:var(--sh);
+  background:linear-gradient(155deg,#10333B,#15262B 70%);
+  position:relative;aspect-ratio:1/1.04;overflow:hidden;
+}
+.map-card svg{position:absolute;inset:0;width:100%;height:100%}
+.map-pin{
+  position:absolute;display:inline-flex;align-items:center;gap:7px;
+  background:var(--cream);border:var(--bd);border-radius:999px;
+  font-size:11.5px;font-weight:900;padding:6px 13px;white-space:nowrap;
+  box-shadow:var(--sh-s);transition:transform .25s var(--ease),background .25s;cursor:default;
+}
+.map-pin:hover{transform:scale(1.08) rotate(-2deg);background:var(--lime)}
+.map-pin .d{width:8px;height:8px;border-radius:50%;background:var(--coral);border:1.5px solid var(--ink)}
+@media(max-width:840px){.field .fg{grid-template-columns:1fr}}
+
+/* ============ OUTPUT ============ */
+.output{background:var(--ink);color:var(--cream);border-top:var(--bd)}
+.output .tt-badge{background:var(--yellow);color:var(--ink)}
+.output .tt h2{color:var(--cream)}
+.output .tt h2 .mk{background:linear-gradient(transparent 58%,rgba(255,212,58,.3) 58%)}
+.output .tt .sub{color:rgba(251,248,239,.55)}
+.out-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:14px}
+.out{
+  border:2px solid var(--cream);border-radius:18px;padding:24px 12px 20px;text-align:center;
+  transition:transform .3s var(--ease),background .3s;
+}
+.out:hover{transform:translateY(-6px) rotate(-1deg)}
+.out:nth-child(1):hover{background:rgba(155,232,223,.14)}
+.out:nth-child(2):hover{background:rgba(199,242,95,.12)}
+.out:nth-child(3):hover{background:rgba(255,212,58,.12)}
+.out:nth-child(4):hover{background:rgba(255,107,87,.14)}
+.out:nth-child(5):hover{background:rgba(201,184,255,.14)}
+.out:nth-child(6):hover{background:rgba(251,248,239,.1)}
+.out .em{font-size:30px;line-height:1;margin-bottom:12px;display:block}
+.out h3{font-size:12px;font-weight:900;letter-spacing:.04em}
+@media(max-width:920px){.out-grid{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:520px){.out-grid{grid-template-columns:repeat(2,1fr)}}
+
+/* ============ MENTOR ============ */
+.mentor-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.mt{
+  border:var(--bd);border-radius:var(--r);background:#fff;box-shadow:var(--sh);
+  padding:28px 22px;position:relative;
+  transition:transform .3s var(--ease),box-shadow .3s;
+}
+.mt:hover{transform:translate(3px,3px);box-shadow:2px 2px 0 var(--ink)}
+.mt-badge{
+  position:absolute;top:-13px;left:18px;
+  border:var(--bd);border-radius:999px;padding:4px 14px;
+  font-family:'Space Grotesk',sans-serif;font-size:9.5px;font-weight:700;letter-spacing:.2em;
+  transform:rotate(-3deg);
+}
+.mt:nth-child(1) .mt-badge{background:var(--mint)}
+.mt:nth-child(2) .mt-badge{background:var(--lime)}
+.mt:nth-child(3) .mt-badge{background:var(--yellow)}
+.mt:nth-child(4) .mt-badge{background:var(--lav)}
+.mt h3{font-size:16px;font-weight:900;margin:12px 0 8px;letter-spacing:.03em}
+.mt p{font-size:12px;color:rgba(21,38,43,.65);line-height:2}
+@media(max-width:880px){.mentor-grid{grid-template-columns:repeat(2,1fr)}}
+
+/* ============ MEMBERS ============ */
+.members-band{
+  border:var(--bd);border-radius:28px;box-shadow:var(--sh);
+  background:linear-gradient(130deg,var(--teal) 0%,var(--teal-dark) 80%);
+  color:#fff;padding:clamp(30px,4.5vw,54px);
+  display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(24px,4vw,52px);align-items:center;
+  position:relative;overflow:hidden;
+}
+.members-band::after{
+  content:"MEMBERS ONLY";position:absolute;right:-30px;bottom:8px;
+  font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:78px;line-height:1;
+  color:transparent;-webkit-text-stroke:1.5px rgba(255,255,255,.16);pointer-events:none;
+}
+.members-band h2{font-size:clamp(23px,3.2vw,32px);font-weight:900;letter-spacing:.05em;margin:8px 0 14px}
+.members-band .d{font-size:13px;line-height:2.15;color:rgba(255,255,255,.82)}
+.mb-tag{
+  display:inline-block;background:var(--yellow);color:var(--ink);border:var(--bd);
+  border-radius:999px;font-family:'Space Grotesk',sans-serif;font-size:10px;font-weight:700;
+  letter-spacing:.24em;padding:6px 16px;transform:rotate(-2deg);
+}
+.mb-links{display:flex;flex-direction:column;gap:12px;position:relative;z-index:2}
+.mb-link{
+  display:flex;align-items:center;gap:16px;text-decoration:none;
+  background:#fff;color:var(--ink);border:var(--bd);border-radius:16px;
+  padding:16px 20px;box-shadow:var(--sh-s);
+  transition:transform .25s var(--ease),box-shadow .25s;
+}
+.mb-link:hover{transform:translate(2px,2px);box-shadow:2px 2px 0 var(--ink)}
+.mb-ic{
+  width:42px;height:42px;border:var(--bd);border-radius:12px;flex-shrink:0;
+  display:flex;align-items:center;justify-content:center;font-size:19px;
+}
+.mb-link:nth-child(1) .mb-ic{background:var(--mint)}
+.mb-link:nth-child(2) .mb-ic{background:var(--lime)}
+.mb-link:nth-child(3) .mb-ic{background:var(--yellow)}
+.mb-link b{display:block;font-size:14px;font-weight:900;line-height:1.4}
+.mb-link i{font-style:normal;font-size:11px;color:rgba(21,38,43,.5);font-weight:700}
+.mb-link .ar{margin-left:auto;font-weight:900}
+.mb-note{grid-column:1/-1;font-size:11px;color:rgba(255,255,255,.6);position:relative;z-index:2}
+@media(max-width:820px){.members-band{grid-template-columns:1fr}}
+
+/* ============ NEWS ============ */
+.news-list{border-top:var(--bd)}
+.news-item{
+  display:flex;align-items:baseline;gap:22px;padding:20px 6px;border-bottom:var(--bd);
+  text-decoration:none;color:var(--ink);transition:background .25s,padding-left .25s var(--ease);
+}
+.news-item:hover{background:#fff;padding-left:18px}
+.news-date{font-family:'Space Grotesk',sans-serif;font-size:11px;font-weight:700;letter-spacing:.16em;color:var(--teal-dark);flex-shrink:0;min-width:104px}
+.news-t{font-size:13.5px;font-weight:700;flex:1}
+.news-new{
+  font-family:'Space Grotesk',sans-serif;font-size:9px;font-weight:700;letter-spacing:.16em;
+  background:var(--coral);color:#fff;border:1.5px solid var(--ink);border-radius:999px;
+  padding:2px 10px;margin-left:10px;vertical-align:2px;
+}
+
+/* ============ FAQ ============ */
+.faq{background:linear-gradient(150deg,#F4F0E4,var(--cream))}
+.faq-list{max-width:780px;margin:0 auto}
+.fq{
+  border:var(--bd);border-radius:18px;background:#fff;margin-bottom:14px;
+  box-shadow:var(--sh-s);overflow:hidden;transition:box-shadow .25s;
+}
+.fq[open]{box-shadow:var(--sh)}
+.fq summary{
+  list-style:none;cursor:pointer;display:flex;align-items:center;gap:18px;
+  padding:20px 24px;font-weight:900;font-size:14.5px;
+}
+.fq summary::-webkit-details-marker{display:none}
+.fq .q{
+  width:34px;height:34px;border:var(--bd);border-radius:50%;background:var(--lime);
+  display:flex;align-items:center;justify-content:center;flex-shrink:0;
+  font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:14px;
+}
+.fq .x{margin-left:auto;font-weight:900;font-size:18px;transition:transform .3s var(--ease)}
+.fq[open] .x{transform:rotate(45deg)}
+.fq .a{padding:0 24px 22px 76px;font-size:13px;color:rgba(21,38,43,.66);line-height:2.1}
+
+/* ============ CTA ============ */
+.cta{position:relative;overflow:hidden;text-align:center}
+.cta .big{
+  font-size:clamp(30px,5.6vw,58px);font-weight:900;line-height:1.5;letter-spacing:.04em;
+  margin-bottom:18px;
+}
+.cta .big .mk{background:linear-gradient(transparent 58%,var(--lime) 58%)}
+.cta p{color:rgba(21,38,43,.6);font-size:14px;margin-bottom:38px}
+.cta-stickers span{
+  position:absolute;font-family:'Yomogi',cursive;font-size:15px;font-weight:700;
+  border:var(--bd);background:#fff;border-radius:999px;padding:8px 18px;
+  box-shadow:var(--sh-s);animation:bob 5s ease-in-out infinite;
+}
+@media(max-width:760px){.cta-stickers{display:none}}
+
+/* ============ FOOTER ============ */
+footer{background:var(--ink);color:rgba(251,248,239,.66);border-top:var(--bd);padding:54px 0 38px}
+.foot-top{display:flex;align-items:center;justify-content:space-between;gap:26px;flex-wrap:wrap}
+.foot-logo img{height:64px;width:auto;filter:brightness(0) invert(1);opacity:.95}
+.foot-nav{display:flex;gap:22px;flex-wrap:wrap;list-style:none}
+.foot-nav a{font-size:12px;font-weight:700;text-decoration:none;color:rgba(251,248,239,.66);transition:color .25s}
+.foot-nav a:hover{color:var(--lime)}
+.foot-sns{display:flex;gap:10px}
+.foot-sns a{
+  width:40px;height:40px;border:2px solid rgba(251,248,239,.3);border-radius:50%;
+  display:flex;align-items:center;justify-content:center;text-decoration:none;
+  transition:background .25s,border-color .25s,transform .25s var(--ease);
+}
+.foot-sns a:hover{background:var(--teal);border-color:var(--teal);transform:rotate(-8deg)}
+.foot-sns svg{width:16px;height:16px;fill:rgba(251,248,239,.85)}
+.foot-base{
+  margin-top:38px;padding-top:24px;border-top:1px solid rgba(251,248,239,.14);
+  display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:14px;
+  font-size:10.5px;opacity:.6;
+}
+.foot-host{display:inline-flex;align-items:center;gap:12px}
+.foot-host img{height:13px;width:auto;filter:brightness(0) invert(1);opacity:.85}
+
+/* ============ MOBILE FIXED CTA ============ */
+.fixed-cta{position:fixed;bottom:14px;left:14px;right:14px;z-index:90;display:none}
+.fixed-cta a{
+  display:flex;align-items:center;justify-content:center;gap:10px;
+  background:var(--lime);color:var(--ink);border:var(--bd);border-radius:999px;
+  font-weight:900;font-size:14px;padding:16px;text-decoration:none;
+  box-shadow:var(--sh);
+}
+@media(max-width:760px){
+  .fixed-cta{display:block}
+  body{padding-bottom:78px}
+  section{padding:56px 0}
+}
+</style>
+</head>
+<body>
+
+<header id="hd">
+  <nav class="nav">
+    <a href="#top" class="nav-fipo"><img src="assets/fipo-logo.svg" alt="福島イノベーション・コースト構想推進機構"></a>
+    <div class="nav-right">
+      <a href="#innove" class="nav-link en">ABOUT</a>
+      <a href="#programs" class="nav-link en">PROGRAM</a>
+      <a href="#flow" class="nav-link en">FLOW</a>
+      <a href="#archive" class="nav-link en">ARCHIVE</a>
+      <a href="#news" class="nav-link en">NEWS</a>
+      <a href="#members" class="nav-member">参加者の方へ</a>
+    </div>
+  </nav>
+</header>
+
+<!-- ============ HERO ============ -->
+<section class="hero dotted" id="top">
+  <div class="hero-blob hb1"></div>
+  <div class="hero-blob hb2"></div>
+  <div class="container">
+    <div class="bento">
+      <div class="cell c-copy">
+        <span class="eyebrow">INNOVE FIELD CAMP ⛺ FUKUSHIMA</span>
+        <h1>
+          <span class="w1"><span>学校の外で、</span></span>
+          <span class="w2"><span><span class="grad">未来</span>を見つける。</span></span>
+        </h1>
+        <p class="lead">イノベ地域の企業・人・地域を取材し、高校生の視点で、動画・SNS・デザイン・提案にまとめるフィールド型クリエイティブプログラム。</p>
+        <div class="actions">
+          <a href="#members" class="btn btn-lime">参加者の方はこちら</a>
+          <a href="#archive" class="btn btn-white">活動記録を見る →</a>
+        </div>
+      </div>
+      <div class="cell c-logo">
+        <span class="spark" style="top:18px;left:20px">✳</span>
+        <span class="spark" style="bottom:22px;right:24px;animation-delay:-4s">✦</span>
+        <img src="assets/logo.png" alt="イノベ フィールド キャンプ">
+      </div>
+      <a class="cell c-news" href="#news">
+        <span class="tag">NEWS</span>
+        <span class="txt">プログラムの最新情報はこちらに掲載します</span>
+        <span class="ar">→</span>
+      </a>
+      <div class="cell c-d1"><span class="c-dk en">For</span><span class="c-dv">福島県内の高校生</span></div>
+      <div class="cell c-d2"><span class="c-dk en">Term</span><span class="c-dv">調整中</span></div>
+      <div class="cell c-d3"><span class="c-dk en">Field</span><span class="c-dv">イノベーション・コースト構想エリア</span></div>
+    </div>
+  </div>
+  <div class="marquee">
+    <div class="mq-track">
+      <span>見つける <i>✳</i> 考える <i>✳</i> つくる <i>✳</i> 届ける <i>⛺</i></span>
+      <span>FIND <i>✳</i> THINK <i>✳</i> CREATE <i>✳</i> DELIVER <i>⛺</i></span>
+      <span>見つける <i>✳</i> 考える <i>✳</i> つくる <i>✳</i> 届ける <i>⛺</i></span>
+      <span>FIND <i>✳</i> THINK <i>✳</i> CREATE <i>✳</i> DELIVER <i>⛺</i></span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ABOUT INNOVE ============ -->
+<section class="innove" id="innove">
+  <div class="container">
+    <div class="tt rv">
+      <span class="tt-badge en">01 <i>/</i> ABOUT</span>
+      <h2>そもそも、<span class="mk">福島イノベ</span>って？</h2>
+      <p class="sub">「福島イノベーション・コースト構想」は、東日本大震災及び原子力災害によって失われた浜通り地域等の産業を回復するための国家プロジェクト。世界の最先端に挑む現場が、福島・浜通りに集まっています。</p>
+    </div>
+    <div class="card-grid">
+      <div class="innove-main rv">
+        <p style="margin-top:14px">ロボット・ドローン、エネルギー、農林水産業——。教科書にはまだ載っていない「未来の現場」が、家から少し足を伸ばした場所にあります。</p>
+        <p>本プログラムは、公益財団法人 福島イノベーション・コースト構想推進機構の事業として実施されます。</p>
+        <div class="innove-host">
+          <span class="hl en">HOSTED BY</span>
+          <a href="https://www.fipo.or.jp/" target="_blank" rel="noopener"><img src="assets/fipo-logo.svg" alt="福島イノベーション・コースト構想推進機構"></a>
+        </div>
+        <div><a href="https://www.fipo.or.jp/" target="_blank" rel="noopener" class="btn btn-white" style="padding:13px 28px;font-size:13px">公式サイトを見る ↗</a></div>
+      </div>
+      <div class="innove-facts">
+        <div class="fact rv rv-d1">
+          <div class="fact-v en">6<small> 分野</small></div>
+          <div>
+            <p class="fact-d">廃炉／ロボット・ドローン／エネルギー・環境・リサイクル／農林水産業／医療関連／航空宇宙</p>
+            <div class="fact-dots">
+              <i style="background:#4793C9"></i><i style="background:#FF6D00"></i><i style="background:#7FBD4F"></i>
+              <i style="background:#E8005E"></i><i style="background:#8C4296"></i><i style="background:#6CB2BB"></i>
+            </div>
+          </div>
+        </div>
+        <div class="fact rv rv-d2">
+          <div class="fact-v en">15<small> 市町村</small></div>
+          <p class="fact-d">浜通り地域等の15市町村がプロジェクトの対象エリア</p>
+        </div>
+        <div class="fact rv rv-d3">
+          <div class="fact-v" style="font-size:clamp(22px,2.6vw,30px)">世界基準</div>
+          <p class="fact-d">福島ロボットテストフィールドをはじめ、世界に誇る研究・実証拠点が集積。挑戦する企業・起業家が集まり続けています</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROGRAMS ============ -->
+<section class="programs" id="programs">
+  <div class="container">
+    <div class="tt rv">
+      <span class="tt-badge en">02 <i>/</i> PROGRAM</span>
+      <h2>選べる、<span class="mk">２つのチャレンジ</span>。</h2>
+    </div>
+    <div class="prog-grid">
+      <div class="prog p1 rv rv-d1">
+        <div class="prog-no en">01</div>
+        <span class="prog-tag en">MEDIA</span>
+        <h3>広報コンテンツ制作プログラム</h3>
+        <p class="copy">見つけた魅力を、伝わるカタチに。</p>
+        <p class="d">現地取材やインタビューを通じて、イノベ地域の企業・人・仕事・未来を取材し、動画、SNS投稿、ポスター、記事などの広報コンテンツを制作します。</p>
+        <div class="prog-chips">
+          <span>🎬 動画制作</span><span>📷 写真撮影</span><span>🎤 インタビュー</span>
+          <span>📱 SNS投稿</span><span>🎨 ポスター</span><span>✍️ 記事制作</span>
+        </div>
+      </div>
+      <div class="prog p2 rv rv-d2">
+        <div class="prog-no en">02</div>
+        <span class="prog-tag en">SOLUTION</span>
+        <h3>課題解決力育成プログラム</h3>
+        <p class="copy">地域のリアルな課題に、高校生の視点で挑む。</p>
+        <p class="d">浜通り地域の課題や可能性を学び、地域で活動する人たちの声を聞きながら、課題を整理し、解決アイデアを提案します。</p>
+        <div class="prog-chips">
+          <span>🔎 課題発見</span><span>💡 アイデア</span><span>📝 企画書</span>
+          <span>💬 チーム討議</span><span>🧭 メンター伴走</span><span>🎤 成果発表</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FLOW ============ -->
+<section class="flow dotted" id="flow">
+  <div class="container">
+    <div class="tt rv">
+      <span class="tt-badge en">03 <i>/</i> FLOW</span>
+      <h2>活動の<span class="mk">流れ</span></h2>
+    </div>
+    <div class="flow-scroller rv">
+      <div class="flow-card">
+        <span class="no en">STEP 01</span>
+        <p class="fc-en">KICK OFF</p>
+        <h3>キックオフ</h3>
+        <p>イノベ構想やプログラムの目的を学び、チームごとに活動テーマを設定します。</p>
+        <div class="doodle"><svg viewBox="0 0 90 50" fill="none" stroke="#19B5C2" stroke-width="2.5" stroke-linecap="round"><path d="M10 40 L45 10 L80 40"/><path d="M45 10 V 40"/><circle cx="45" cy="44" r="3" fill="#19B5C2" stroke="none"/></svg></div>
+      </div>
+      <div class="flow-card">
+        <span class="no en">STEP 02</span>
+        <p class="fc-en">FIELD WORK</p>
+        <h3>現地フィールドワーク</h3>
+        <p>浜通り地域を訪問し、企業・地域事業者・地域で活動する人を取材します。</p>
+        <div class="doodle"><svg viewBox="0 0 90 50" fill="none" stroke="#FF6B57" stroke-width="2.5" stroke-linecap="round"><path d="M20 42 Q30 8 48 24 T82 14"/><circle cx="20" cy="42" r="4" fill="#FF6B57" stroke="none"/><path d="M76 8 l8 6 -9 4z" fill="#FF6B57" stroke="none"/></svg></div>
+      </div>
+      <div class="flow-card">
+        <span class="no en">STEP 03</span>
+        <p class="fc-en">CREATION</p>
+        <h3>企画・制作ワーク</h3>
+        <p>取材内容をもとに、動画・記事・ポスター・課題解決提案を制作します。</p>
+        <div class="doodle"><svg viewBox="0 0 90 50" fill="none" stroke="#86B82E" stroke-width="2.5" stroke-linecap="round"><rect x="14" y="10" width="48" height="32" rx="5"/><path d="M28 26 l8 8 14 -16"/><path d="M70 16 l10 -8 M74 28 l12 -2 M70 38 l10 6"/></svg></div>
+      </div>
+      <div class="flow-card">
+        <span class="no en">STEP 04</span>
+        <p class="fc-en">REVIEW</p>
+        <h3>中間レビュー</h3>
+        <p>メンターや関係者からフィードバックを受け、内容をブラッシュアップします。</p>
+        <div class="doodle"><svg viewBox="0 0 90 50" fill="none" stroke="#9A86E8" stroke-width="2.5" stroke-linecap="round"><path d="M14 24 Q14 8 34 8 Q54 8 54 24 Q54 36 38 36 L30 44 L32 36 Q14 36 14 24Z"/><path d="M62 18 q14 4 14 14 q0 8 -10 10"/><circle cx="26" cy="22" r="1.6" fill="#9A86E8"/><circle cx="34" cy="22" r="1.6" fill="#9A86E8"/><circle cx="42" cy="22" r="1.6" fill="#9A86E8"/></svg></div>
+      </div>
+      <div class="flow-card">
+        <span class="no en">STEP 05</span>
+        <p class="fc-en">PRESENTATION</p>
+        <h3>成果発表</h3>
+        <p>制作物や提案内容を発表し、想いを伝えます。</p>
+        <div class="doodle"><svg viewBox="0 0 90 50" fill="none" stroke="#E8B400" stroke-width="2.5" stroke-linecap="round"><path d="M30 8 h32 v22 h-32z" rx="3"/><path d="M46 30 V42 M36 46 h20"/><path d="M14 14 l8 4 M12 26 l9 0 M14 38 l8 -4"/></svg></div>
+      </div>
+      <div class="flow-card">
+        <span class="no en">STEP 06</span>
+        <p class="fc-en">ARCHIVE</p>
+        <h3>成果公開・記録</h3>
+        <p>LPやWEBで成果を発信し、活動の軌跡を未来へ残します。</p>
+        <div class="doodle"><svg viewBox="0 0 90 50" fill="none" stroke="#19B5C2" stroke-width="2.5" stroke-linecap="round"><circle cx="45" cy="25" r="17"/><path d="M28 25 h34 M45 8 q10 8 10 17 t-10 17 M45 8 q-10 8 -10 17 t10 17"/></svg></div>
+      </div>
+    </div>
+    <p class="flow-hint">← 横にスクロールできるよ →</p>
+  </div>
+</section>
+
+<!-- ============ ARCHIVE ============ -->
+<section class="archive" id="archive">
+  <div class="container">
+    <div class="arch-head rv">
+      <div class="tt" style="margin-bottom:0">
+        <span class="tt-badge en">04 <i>/</i> ARCHIVE</span>
+        <h2>活動の<span class="mk">記録</span>を、未来へ。</h2>
+        <p class="sub">フィールドワークの様子や参加者の声、制作過程、成果発表まで。活動の軌跡をここに残していきます。</p>
+      </div>
+      <a href="#archive" class="btn btn-white" style="flex-shrink:0">すべて見る →</a>
+    </div>
+    <div class="arch-grid">
+      <a href="#" class="pola rv rv-d1">
+        <div class="pola-ph pp1"><span class="cs en">COMING SOON</span></div>
+        <h3>キックオフレポート</h3>
+        <p class="tags">#キックオフ #チームビルド</p>
+        <p class="hand-date">date : 近日公開…✍</p>
+      </a>
+      <a href="#" class="pola rv rv-d2">
+        <div class="pola-ph pp2"><span class="cs en">COMING SOON</span></div>
+        <h3>現地でインタビュー！</h3>
+        <p class="tags">#フィールドワーク #取材</p>
+        <p class="hand-date">date : 近日公開…📷</p>
+      </a>
+      <a href="#" class="pola rv rv-d3">
+        <div class="pola-ph pp3"><span class="cs en">COMING SOON</span></div>
+        <h3>動画制作ワークショップ</h3>
+        <p class="tags">#制作 #動画編集</p>
+        <p class="hand-date">date : 近日公開…🎬</p>
+      </a>
+      <a href="#" class="pola rv rv-d4">
+        <div class="pola-ph pp4"><span class="cs en">COMING SOON</span></div>
+        <h3>中間レビューを実施</h3>
+        <p class="tags">#レビュー #フィードバック</p>
+        <p class="hand-date">date : 近日公開…💬</p>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FIELD ============ -->
+<section class="field" id="field">
+  <div class="container">
+    <div class="fg">
+      <div class="rv">
+        <div class="tt" style="margin-bottom:0">
+          <span class="tt-badge en">05 <i>/</i> FIELD</span>
+          <h2>フィールドは、<span class="mk">浜通り</span>。</h2>
+          <p class="sub">ロボット、ドローン、エネルギー、農林水産業、まちづくり、起業。イノベ地域には、これからの福島をつくる現場があります。高校生だからこそ見つけられる視点を、自分たちの言葉で記録していきます。</p>
+        </div>
+        <div class="field-kw">
+          <span class="stk">🤖 ロボット</span><span class="stk">🛸 ドローン</span><span class="stk">⚡ エネルギー</span>
+          <span class="stk">🌾 農林水産業</span><span class="stk">🏘️ まちづくり</span><span class="stk">🚀 起業</span>
+        </div>
+      </div>
+      <div class="map-card rv rv-d2">
+        <svg viewBox="0 0 480 500" preserveAspectRatio="xMidYMid slice">
+          <defs>
+            <linearGradient id="sea" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0" stop-color="#19B5C2" stop-opacity="0"/>
+              <stop offset="1" stop-color="#19B5C2" stop-opacity=".5"/>
+            </linearGradient>
+          </defs>
+          <rect x="300" y="0" width="180" height="500" fill="url(#sea)"/>
+          <path d="M325 0 Q340 70 332 130 Q325 200 337 280 Q347 360 335 430 Q330 470 334 500"
+            fill="none" stroke="#9BE8DF" stroke-width="3.5" stroke-linecap="round"/>
+          <path d="M170 0 Q140 80 155 160 Q168 230 140 300 Q116 370 140 440 Q152 480 138 500"
+            fill="none" stroke="rgba(251,248,239,.2)" stroke-width="2" stroke-dasharray="7 9" stroke-linecap="round"/>
+          <g stroke="rgba(251,248,239,.45)" stroke-width="2" fill="none" stroke-linecap="round">
+            <path d="M385 95 q9 -7 18 0 q9 -7 18 0"/>
+            <path d="M400 235 q9 -7 18 0 q9 -7 18 0"/>
+            <path d="M380 385 q9 -7 18 0 q9 -7 18 0"/>
+          </g>
+          <g fill="rgba(251,248,239,.14)">
+            <circle cx="80" cy="80" r="2.4"/><circle cx="130" cy="60" r="2.4"/><circle cx="90" cy="160" r="2.4"/>
+            <circle cx="60" cy="260" r="2.4"/><circle cx="110" cy="350" r="2.4"/><circle cx="70" cy="430" r="2.4"/>
+            <circle cx="240" cy="60" r="2.4"/><circle cx="250" cy="180" r="2.4"/><circle cx="230" cy="300" r="2.4"/>
+          </g>
+          <text x="395" y="478" font-family="Space Grotesk" font-weight="700" font-size="11" letter-spacing="4" fill="rgba(251,248,239,.5)">PACIFIC</text>
+          <path d="M195 90 l4 12 12 4 -12 4 -4 12 -4 -12 -12 -4 12 -4Z" fill="#FFD43A"/>
+        </svg>
+        <span class="map-pin" style="top:6%;left:40%"><span class="d"></span>相馬エリア</span>
+        <span class="map-pin" style="top:20%;left:50%"><span class="d"></span>南相馬エリア</span>
+        <span class="map-pin" style="top:37%;left:42%"><span class="d"></span>双葉エリア</span>
+        <span class="map-pin" style="top:53%;left:52%"><span class="d"></span>大熊・富岡エリア</span>
+        <span class="map-pin" style="top:69%;left:38%"><span class="d"></span>川内・楢葉エリア</span>
+        <span class="map-pin" style="top:84%;left:46%"><span class="d"></span>広野・いわきエリア</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ OUTPUT ============ -->
+<section class="output" id="output">
+  <div class="container">
+    <div class="tt rv">
+      <span class="tt-badge en">06 <i>/</i> OUTPUT</span>
+      <h2>つくった成果は、<span class="mk">社会に届ける</span>。</h2>
+      <p class="sub">高校生の視点で見つけた地域の魅力や課題を、発表会や、WEB・SNSを通じて多くの人に届けます。</p>
+    </div>
+    <div class="out-grid">
+      <div class="out rv rv-d1"><span class="em">📱</span><h3>ショート動画</h3></div>
+      <div class="out rv rv-d2"><span class="em">📰</span><h3>インタビュー記事</h3></div>
+      <div class="out rv rv-d3"><span class="em">💬</span><h3>SNS投稿</h3></div>
+      <div class="out rv rv-d4"><span class="em">🎨</span><h3>ポスター・チラシ</h3></div>
+      <div class="out rv rv-d5"><span class="em">💡</span><h3>課題解決アイデア</h3></div>
+      <div class="out rv rv-d6"><span class="em">📊</span><h3>発表資料・提案書</h3></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MENTOR ============ -->
+<section class="mentor-sec dotted" id="mentor">
+  <div class="container">
+    <div class="tt rv">
+      <span class="tt-badge en">07 <i>/</i> MENTOR</span>
+      <h2>プロと一緒に、<span class="mk">考えて、つくる</span>。</h2>
+      <p class="sub">地域や事業づくりに詳しいメンター、動画・デザイン・広報の専門スタッフが、高校生の活動をサポートします。</p>
+    </div>
+    <div class="mentor-grid">
+      <div class="mt rv rv-d1">
+        <span class="mt-badge en">LOCAL</span>
+        <h3>地域伴走メンター</h3>
+        <p>浜通りで活動する起業家・地域プレイヤーが、課題発見から提案まで伴走します。</p>
+      </div>
+      <div class="mt rv rv-d2">
+        <span class="mt-badge en">CREATION</span>
+        <h3>制作メンター</h3>
+        <p>映像・写真・デザインのプロクリエイターが、制作の基礎から表現まで指導します。</p>
+      </div>
+      <div class="mt rv rv-d3">
+        <span class="mt-badge en">PUBLICITY</span>
+        <h3>広報メンター</h3>
+        <p>広告・SNS運用の専門スタッフが、「届く発信」のつくり方をサポートします。</p>
+      </div>
+      <div class="mt rv rv-d4">
+        <span class="mt-badge en">SOLUTION</span>
+        <h3>課題解決メンター</h3>
+        <p>課題整理や企画立案の専門家が、アイデアを「提案」に磨き上げる過程をサポートします。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MEMBERS ============ -->
+<section class="members" id="members">
+  <div class="container">
+    <div class="members-band rv">
+      <div>
+        <span class="mb-tag en">FOR MEMBERS</span>
+        <h2>参加者の方へ</h2>
+        <p class="d">このサイトは、参加する高校生のみなさんとの連絡ツールも兼ねています。活動スケジュールの確認、資料の受け取り、事務局への連絡はこちらから。</p>
+      </div>
+      <div class="mb-links">
+        <a href="#" class="mb-link">
+          <span class="mb-ic">📅</span>
+          <span><b>活動スケジュール</b><i>日程・集合場所の確認</i></span>
+          <span class="ar">→</span>
+        </a>
+        <a href="#" class="mb-link">
+          <span class="mb-ic">📂</span>
+          <span><b>配布資料・テンプレート</b><i>ワークシート等のダウンロード</i></span>
+          <span class="ar">→</span>
+        </a>
+        <a href="#" class="mb-link">
+          <span class="mb-ic">💬</span>
+          <span><b>事務局への連絡</b><i>質問・欠席連絡・相談はこちら</i></span>
+          <span class="ar">→</span>
+        </a>
+      </div>
+      <p class="mb-note">※ 参加者専用ページのURL・アクセス方法は、キックオフ時にご案内します。</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ NEWS ============ -->
+<section class="news" id="news">
+  <div class="container">
+    <div class="tt rv">
+      <span class="tt-badge en">08 <i>/</i> NEWS</span>
+      <h2>お知らせ</h2>
+    </div>
+    <div class="news-list rv">
+      <a href="#" class="news-item">
+        <span class="news-date en">COMING SOON</span>
+        <span class="news-t">プログラムの最新情報はこちらに掲載します<span class="news-new en">NEW</span></span>
+      </a>
+      <a href="#" class="news-item">
+        <span class="news-date en">—</span>
+        <span class="news-t">キックオフのお知らせ（予定）</span>
+      </a>
+      <a href="#" class="news-item">
+        <span class="news-date en">—</span>
+        <span class="news-t">フィールドワークの活動記録を公開（予定）</span>
+      </a>
+      <a href="#" class="news-item">
+        <span class="news-date en">—</span>
+        <span class="news-t">成果発表会のご案内（予定）</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="faq" id="faq">
+  <div class="container">
+    <div class="tt rv" style="align-items:center;text-align:center">
+      <span class="tt-badge en" style="align-self:center">09 <i>/</i> FAQ</span>
+      <h2>よくある<span class="mk">質問</span></h2>
+    </div>
+    <div class="faq-list rv">
+      <details class="fq">
+        <summary><span class="q en">Q</span>動画やデザインの経験がなくても参加できますか？<span class="x">＋</span></summary>
+        <div class="a">参加できます。専門スタッフが基礎からサポートします。</div>
+      </details>
+      <details class="fq">
+        <summary><span class="q en">Q</span>友達と一緒に活動できますか？<span class="x">＋</span></summary>
+        <div class="a">チーム編成や活動内容に応じて調整します。</div>
+      </details>
+      <details class="fq">
+        <summary><span class="q en">Q</span>現地活動の交通手段はどうなりますか？<span class="x">＋</span></summary>
+        <div class="a">事務局側で調整予定です。詳細は参加決定後にご案内します。</div>
+      </details>
+      <details class="fq">
+        <summary><span class="q en">Q</span>成果物はどこで公開されますか？<span class="x">＋</span></summary>
+        <div class="a">Web、SNS、成果発表会等で公開予定です。</div>
+      </details>
+      <details class="fq">
+        <summary><span class="q en">Q</span>活動記録は後から見ることができますか？<span class="x">＋</span></summary>
+        <div class="a">活動レポートや成果アーカイブとして掲載予定です。</div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CTA ============ -->
+<section class="cta dotted">
+  <div class="cta-stickers">
+    <span style="top:16%;left:9%;animation-delay:-1s">いつもと違う夏になる☀</span>
+    <span style="top:60%;left:6%;animation-delay:-3s">おもしろい大人に会いに行く</span>
+    <span style="top:20%;right:8%;animation-delay:-2s">まだ知らない福島がある🗺</span>
+    <span style="top:64%;right:7%;animation-delay:-4s">仲間と、現場へ。⛺</span>
+  </div>
+  <div class="container rv">
+    <h2 class="big">未来は、<span class="mk">教室の外</span>にある。</h2>
+    <p>イノベ フィールド キャンプの活動の軌跡を、これから記録していきます。</p>
+    <a href="#archive" class="btn btn-lime" style="font-size:15px;padding:18px 44px">活動記録を見る →</a>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="foot-top">
+      <div class="foot-logo"><img src="assets/logo.png" alt="イノベ フィールド キャンプ"></div>
+      <ul class="foot-nav">
+        <li><a href="#innove">福島イノベとは</a></li>
+        <li><a href="#programs">プログラム</a></li>
+        <li><a href="#flow">活動の流れ</a></li>
+        <li><a href="#archive">活動記録</a></li>
+        <li><a href="#mentor">メンター</a></li>
+        <li><a href="#news">お知らせ</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#members">参加者の方へ</a></li>
+      </ul>
+      <div class="foot-sns">
+        <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.8.07 3.25.15 4.77 1.7 4.92 4.92.06 1.27.07 1.65.07 4.81 0 3.17-.01 3.54-.07 4.81-.15 3.22-1.66 4.77-4.92 4.92-1.27.06-1.64.07-4.81.07-3.16 0-3.54-.01-4.8-.07-3.27-.15-4.78-1.7-4.93-4.93-.06-1.26-.07-1.64-.07-4.8 0-3.16.01-3.54.07-4.81C2.42 3.97 3.93 2.42 7.2 2.27 8.45 2.21 8.83 2.2 12 2.2zm0 3.7a6.1 6.1 0 100 12.2 6.1 6.1 0 000-12.2zm0 10.05a3.95 3.95 0 110-7.9 3.95 3.95 0 010 7.9zm6.34-11.7a1.42 1.42 0 100 2.85 1.42 1.42 0 000-2.85z"/></svg></a>
+        <a href="#" aria-label="X"><svg viewBox="0 0 24 24"><path d="M18.9 2H22l-7.03 8.04L23.2 22h-6.46l-5.07-6.62L5.87 22H2.74l7.52-8.6L1.6 2h6.63l4.58 6.05L18.9 2zm-1.13 18.13h1.72L6.34 3.74H4.5l13.27 16.4z"/></svg></a>
+        <a href="#" aria-label="YouTube"><svg viewBox="0 0 24 24"><path d="M23.5 7.2a3.02 3.02 0 00-2.12-2.14C19.5 4.55 12 4.55 12 4.55s-7.5 0-9.38.51A3.02 3.02 0 00.5 7.2 31.6 31.6 0 000 12c0 1.62.17 3.23.5 4.8a3.02 3.02 0 002.12 2.14c1.88.51 9.38.51 9.38.51s7.5 0 9.38-.51a3.02 3.02 0 002.12-2.14c.33-1.57.5-3.18.5-4.8a31.6 31.6 0 00-.5-4.8zM9.6 15.6V8.4l6.27 3.6L9.6 15.6z"/></svg></a>
+      </div>
+    </div>
+    <div class="foot-base">
+      <span class="foot-host"><span class="en" style="letter-spacing:.2em;font-size:9px">HOSTED BY</span><a href="https://www.fipo.or.jp/" target="_blank" rel="noopener"><img src="assets/fipo-logo.svg" alt="福島イノベーション・コースト構想推進機構"></a></span>
+      <span>地域若年層によるイノベ構想理解促進に向けた広報コンテンツ制作・課題解決力育成支援業務　© INNOVE FIELD CAMP</span>
+    </div>
+  </div>
+</footer>
+
+<div class="fixed-cta"><a href="#members">参加者の方はこちら ⛺</a></div>
+
+<script>
+const io = new IntersectionObserver(es=>{
+  es.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('on'); io.unobserve(e.target);} });
+},{threshold:.1,rootMargin:"0px 0px -5% 0px"});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+const hd=document.getElementById('hd');
+addEventListener('scroll',()=>{hd.classList.toggle('scrolled',scrollY>30)},{passive:true});
+</script>
+</body>
+</html>
